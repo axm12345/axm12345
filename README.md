@@ -59,6 +59,7 @@ I build AI agents that take boring real-world tasks off people's hands, and I bu
 |---|---|---|
 | 🔧 **Cally** | AI voice agent that calls repair shops and compares their prices for you | [![Live app](https://img.shields.io/badge/▶%20Live%20app-2ea043?style=for-the-badge)](https://cally-repair.vercel.app) [![Code](https://img.shields.io/badge/Code-555555?style=for-the-badge&logo=github)](https://github.com/axm12345/cally) |
 | 💬 **LINE auto-reply bot** | Answers a small shop's customers on LINE in Thai or English, and hands off to a human when it's unsure | [![Code](https://img.shields.io/badge/Code-555555?style=for-the-badge&logo=github)](https://github.com/axm12345/line-demo-cafe-bot) |
+| 📅 **KaoJai** | Reads my Thai LINE group chats and DMs me in English: meeting alerts, a ping when someone mentions me, and an evening digest | [![Code](https://img.shields.io/badge/Code-555555?style=for-the-badge&logo=github)](https://github.com/axm12345/kaojai-line-bot) |
 | 📄 **CV Generator** | Build a CV in your browser with live preview, 4 templates and PDF download | [![Live app](https://img.shields.io/badge/▶%20Live%20app-2ea043?style=for-the-badge)](https://axm12345.github.io/cv-generator/) [![Code](https://img.shields.io/badge/Code-555555?style=for-the-badge&logo=github)](https://github.com/axm12345/cv-generator) |
 | 📈 **SwingBot** | Python trading bot with a backtester, automated tests and strict safety limits (practice account by default) | [![Code](https://img.shields.io/badge/Code-555555?style=for-the-badge&logo=github)](https://github.com/axm12345/swingbot) |
 | 🖥️ **PC Builder Tycoon** | Roblox game (playable v1 prototype): buy parts, build PCs and complete client jobs | [![Code](https://img.shields.io/badge/Code-555555?style=for-the-badge&logo=github)](https://github.com/axm12345/pc-builder-tycoon) |
@@ -66,6 +67,6 @@ I build AI agents that take boring real-world tasks off people's hands, and I bu
 
 ---
 
-**Tools I use:** TypeScript · Next.js · JavaScript · Python · Flask · Lua (Roblox) · Claude API · ElevenLabs voice agents · Vercel
+**Tools I use:** TypeScript · Next.js · JavaScript · Python · Flask · Lua (Roblox) · Claude API · ElevenLabs voice agents · Cloudflare Workers · Vercel
 
 **Currently learning:** SQL, and building AI agents that work reliably without a person watching them
